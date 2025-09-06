@@ -1,3 +1,4 @@
 # Demo
-This is my first repository
-Author-Ritika Dhayal
+This is my first repository.
+<br>
+Author-Ritika Dhayal.
